@@ -1,0 +1,143 @@
+.body-background {
+    width: 100%;
+    height: 100%;
+    background: repeating-linear-gradient(45deg, #92c9b1, #92c9b1 20px, #b3e0d2 20px, #b3e0d2 40px);
+}
+
+.portfolio {
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+}
+
+.portfolio h1 {
+    font-size: 30px;
+    color: #000000;
+    margin-bottom: 0px;
+}
+
+.portfolio h2 {
+    font-size: 24px;
+    color: #000000;
+    margin-bottom: 0px;
+}
+
+.portfolio h3 {
+    font-size: 18px;
+    color: #000000;
+    margin-bottom: 0px;
+}
+
+
+.profile-picture {
+    margin: auto;
+    justify-content: center;
+    align-items: center;
+    width: 200px;
+    height: 200px;
+    border-radius: 10%;
+}
+
+.profile-picture img {
+    justify-items: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+    border-radius: 50%;
+}
+
+.profile-picture img:hover {
+    transform: scale(1.1);
+    transition: transform 0.3s ease;
+}
+
+.portfolio {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.personal-info {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: large;
+    color: #000000;
+    padding: 0px;
+    text-align: left;
+}
+
+.personal-info h1 {
+    font-size: 24px;
+    margin-bottom: 0px;
+}
+
+.personal-info h2 {
+    font-size: 18px;
+    margin-bottom: 0px;
+}
+
+.personal-info h3 {
+    font-size: 16px;
+    margin-bottom: 0px;
+}
+
+.personal-info h4 {
+    font-size: 14px;
+    margin-bottom: 0px;
+}
+
+.hobbies {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #000000;
+    padding: 20px;
+    text-align: left;
+}
+
+.hobbies h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.hobbies ul {
+    list-style-type: disc;
+    padding-left: 20px;
+}
+
+.hobbies li {
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.favorites {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #000000;
+    padding: 20px;
+    text-align: center;
+}
+
+.favorites h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.favorites table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.favorites th,
+.favorites td {
+    border: 1px solid #000000;
+    padding: 8px;
+    text-align: left;
+}
+
+.favorites th {
+    font-weight: bold;
+}
+
+.favorites td {
+    font-size: 18px;
+}

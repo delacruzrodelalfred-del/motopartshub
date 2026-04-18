@@ -1,0 +1,798 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MotoParts Hub</title>
+    <link rel="stylesheet" href="motor.css">
+
+    <!-------------------------------------------Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<!----------------------------------------- ================= AUTH POPUP (LOGIN) ================= -->
+<div class="popup" id="loginPopup">
+    <div class="popup-content">
+        <span class="close-btn" onclick="closePopup()">✖</span>
+        <h2>Login</h2>
+
+        <input type="email" id="loginEmail" placeholder="Email">
+        <input type="password" id="loginPassword" placeholder="Password">
+
+        <button class="popup-btn" onclick="loginUser()">Login</button>
+    </div>
+</div>
+
+<!-------------------------------------------- ================= AUTH POPUP (REGISTER) ================= -->
+<div class="popup" id="registerPopup">
+    <div class="popup-content">
+
+    <span class="close-btn" onclick="closePopup()">✖</span>
+
+    <h2>Register</h2>
+
+        <input type="text" id="registerUsername" placeholder="Username">
+        <input type="email" id="registerEmail" placeholder="Email">
+        <input type="password" id="registerPassword" placeholder="Password">
+        <input type="text" id="registerPhone" placeholder="Phone Number">
+        <input type="text" id="registerProvince" placeholder="Province">
+        <input type="text" id="registerCity" placeholder="City">
+        <input type="text" id="registerBarangay" placeholder="Barangay">
+        <textarea id="registerAddress" placeholder="Exact Home Address"></textarea>
+
+        <button class="popup-btn" onclick="registerUser()">Register</button>
+    </div>
+</div>
+
+<body>
+
+<!-------------------------------------------------------------NAVBAR -->
+<nav>
+
+    <!-- LEFT: LOGO -->
+    <div class="logo">
+        <span class="logo-icon">🏍️</span>
+        <span>MotoParts Hub</span>
+    </div>
+
+    <!-- CENTER: NAV LINKS -->
+    <ul id="navMenu">
+        <li><a href="#home" class="active">HOME</a></li>
+        <li><a href="#about">ABOUT</a></li>
+        <li><a href="#products">PRODUCTS</a></li>
+        <li><a href="#portfolio">DEVELOPERS</a></li>
+        <li><a href="#contact">CONTACT</a></li>
+    </ul>
+
+    <!-- RIGHT: SEARCH + AUTH -->
+    <div class="nav-right">
+
+        <!-- SEARCH -->
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Search products...">
+            <button onclick="searchProduct()">🔍</button>
+        </div>
+
+        <!-- AUTH -->
+        <div class="auth-buttons">
+            <button onclick="openLogin()">Login</button>
+            <button onclick="openRegister()">Register</button>
+        </div>
+
+    </div>
+
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+</nav>
+
+<!-------------------------------------------------------------HERO -->
+<section id="home" class="hero">
+    <div class="hero-text">
+        <h1>Upgrade Your <span>Ride</span></h1>
+        <p>Premium motorcycle parts for performance, style, and durability.
+Ride better, ride safer, ride with confidence.</p>
+
+        <div class="buttons">
+            <a href="#products" class="btn-shop">Shop Now</a>
+            <a href="#contact" class="btn-contact">Contact Us</a>
+        </div>
+    </div>
+
+    <div class="hero-image">
+        <img src="image/image/logo.png" alt="Motorcycle">
+    </div>
+</section>
+
+<!----------------------------------------------------------ABOUT -->
+<section class="about" id="about">
+    <div class="about-container">
+
+        <div class="about-image">
+            <img src="image/image/aboutmotor.png">
+        </div>
+
+        <div class="about-text">
+            <h1>ABOUT US</h1>
+            <p>
+                We are passionate about providing high-quality motorcycle parts for riders who value performance, safety, and style. Our goal is to help every rider upgrade their experience on the road with reliable and durable products they can trust.
+            </p>
+
+            <div class="about-strength">
+    <h3>About Our Strength</h3>
+
+    <div class="strength-grid">
+        <div class="strength-item">
+            <h2>45K+</h2>
+            <p>Customers Served</p>
+        </div>
+
+        <div class="strength-item">
+            <h2>100K+</h2>
+            <p>Parts Manufactured</p>
+        </div>
+
+        <div class="strength-item">
+            <h2>120K+</h2>
+            <p>Countries & Regions Shipped</p>
+        </div>
+
+        <div class="strength-item">
+            <h2>25K+</h2>
+            <p>Manufacturing Partners</p>
+        </div>
+
+        <div class="why-choose">
+    <h3>Why Choose Us</h3>
+
+    <div class="why-grid">
+
+        <div class="why-item">
+            <h4>Factory Direct Quality</h4>
+            <p>
+                As a professional manufacturer, you can get best quality product with competitive price.
+            </p>
+        </div>
+
+        <div class="why-item">
+            <h4>Comprehensive Team</h4>
+            <p>
+                Strong team offers a comprehensive one-stop solution for all motorcycle parts needs.
+            </p>
+        </div>
+
+        <div class="why-item">
+            <h4>Excellent Service</h4>
+            <p>
+                Our service team supports video and voice conferencing at any time for fast assistance.
+            </p>
+        </div>
+
+        <div class="why-item">
+            <h4>Quality Assurance</h4>
+            <p>
+               We have strict quality control system,also every piece of our goods will be full inspection before shipping.
+            </p>
+        </div>
+
+        <div class="why-item">
+            <h4>Fast Delivery </h4>
+            <p>
+                Our delivery time is around 3-5days.
+            </p>
+        </div>
+
+    </div>
+</div>
+    </div>
+</div>
+        </div>
+
+    </div>
+</section>
+
+
+<!------------------------------------------------------------PRODUCTS -->
+<section class="products" id="products">
+    <h2>OUR PRODUCTS</h2>
+
+   <div class="product-grid">
+
+
+    <div class="product-card" data-name="engine spark plug">
+        <img src="image/image/sparkplug.jpg">
+        <h3>Spark Plug</h3>
+        <p>Reliable ignition spark for stronger combustion and engine start</p>
+        <span class="price">₱150</span>
+        
+        <button class="add-cart">Add to Cart</button>
+        <button class="buy-now">Buy Now</button>
+    </div>
+
+    <div class="product-card" data-name="engine cam shaft">
+        <img src="image/image/cams.png">
+        <h3>Cam Shaft</h3>
+        <p>Optimized valve timing for smoother and efficient engine performance</p>
+        <span class="price">₱550</span>
+
+        <button class="add-cart">Add to Cart</button>
+        <button class="buy-now">Buy Now</button>
+    </div>
+
+    <div class="product-card" data-name="accessory quick throttle">
+        <img src="image/image/quickthrottle.png">
+        <h3>Quick Throttle</h3>
+        <p>Instant throttle response for sharper control and faster acceleration</p>
+        <span class="price">₱3,500</span>
+
+        <button class="add-cart">Add to Cart</button>
+        <button class="buy-now">Buy Now</button>
+    </div>
+
+    <div class="product-card" data-name="motorcycle chain">
+        <img src="image/image/chain.png">
+        <h3>Motorcycle Chain</h3>
+        <p>Heavy-duty drive chain built for durability and high tension resistance</p>
+        <span class="price">₱900</span>
+
+        <button class="add-cart">Add to Cart</button>
+        <button class="buy-now">Buy Now</button>
+    </div>
+
+    <div class="product-card" data-name="accessory brake pads">
+        <img src="image/image/breakpads.png">
+        <h3>Brake Pads</h3>
+        <p>High-friction material for consistent and reliable stopping power</p>
+        <span class="price">₱450</span>
+
+        <button class="add-cart">Add to Cart</button>
+        <button class="buy-now">Buy Now</button>
+    </div>
+
+    <div class="product-card" data-name="accessory helmet">
+        <img src="image/image/helmet.png">
+        <h3>Helmet</h3>
+        <p>Premium impact protection built for maximum rider safety</p>
+        <span class="price">₱12,500</span>
+
+        <button class="add-cart">Add to Cart</button>
+        <button class="buy-now">Buy Now</button>
+    </div>
+
+    <div class="product-card" data-name="engine engine oil">
+        <img src="image/image/engineoil.png">
+        <h3>Engine Oil</h3>
+        <p>High-grade lubrication for smoother engine operation and protection</p>
+        <span class="price">₱350</span>
+
+        <button class="add-cart">Add to Cart</button>
+        <button class="buy-now">Buy Now</button>
+    </div>
+
+    <div class="product-card" data-name="engine air filter">
+        <img src="image/image/airfilter.png">
+        <h3>Air Filter</h3>
+        <p>Improved airflow filtration for cleaner and efficient combustion</p>
+        <span class="price">₱300</span>
+
+        <button class="add-cart">Add to Cart</button>
+        <button class="buy-now">Buy Now</button>
+    </div>
+
+    <div class="product-card" data-name="engine battery">
+        <img src="image/image/battery.png">
+        <h3>Battery</h3>
+        <p>Long-lasting power supply with stable and reliable performance</p>
+        <span class="price">₱2,200</span>
+
+        <button class="add-cart">Add to Cart</button>
+        <button class="buy-now">Buy Now</button>
+    </div>
+
+    <div class="product-card" data-name="engine swing arm">
+        <img src="image/image/swingarm.png">
+        <h3>Swing Arm</h3>
+        <p>Strong frame support for stability and better rear suspension control</p>
+        <span class="price">₱2,500</span>
+
+        <button class="add-cart">Add to Cart</button>
+        <button class="buy-now">Buy Now</button>
+    </div>
+
+    <div class="product-card" data-name=" shock rear shock">
+        <img src="image/image/rareshocks.png">
+        <h3>Rear Shock</h3>
+        <p>Enhanced damping system for smoother and controlled ride comfort</p>
+        <span class="price">₱2,000</span>
+
+        <button class="add-cart">Add to Cart</button>
+        <button class="buy-now">Buy Now</button>
+    </div>
+
+    <div class="product-card" data-name="brake brake fluid">
+        <img src="image/image/brakefluid.png">
+        <h3>Brake Fluid</h3>
+        <p>High-temperature resistant fluid for consistent braking performance</p>
+        <span class="price">₱250</span>
+
+        <button class="add-cart">Add to Cart</button>
+        <button class="buy-now">Buy Now</button>
+    </div>
+
+    <div class="product-card" data-name="accessory side mirror">
+        <img src="image/image/sidemirror.png">
+        <h3>Side Mirror</h3>
+        <p>Wide-angle rear visibility for safer and confident riding</p>
+        <span class="price">₱400</span>
+
+        <button class="add-cart">Add to Cart</button>
+        <button class="buy-now">Buy Now</button>
+    </div>
+
+    <div class="product-card" data-name="engine fuel injector">
+        <img src="image/image/injector.jpg">
+        <h3>Fuel Injector</h3>
+        <p>Precision fuel delivery system for improved efficiency and power</p>
+        <span class="price">₱1,500</span>
+
+        <button class="add-cart">Add to Cart</button>
+        <button class="buy-now">Buy Now</button>
+    </div>
+
+    <div class="product-card" data-name="engine carburetor">
+        <img src="image/image/carburetor.jpg">
+        <h3>Carburetor</h3>
+        <p>Delivers precise air-fuel mix for stronger engine response</p>
+        <span class="price">₱1,200</span>
+        
+        <button class="add-cart">Add to Cart</button>
+        <button class="buy-now">Buy Now</button>
+    </div>
+
+    <div class="product-card" data-name="accessory bomx mags">
+        <img src="image/image/bomxmags.png">
+        <h3>Bomx Mags</h3>
+        <p>Lightweight alloy design for better stability and style</p>
+        <span class="price">₱6,000</span>
+        
+        <button class="add-cart">Add to Cart</button>
+        <button class="buy-now">Buy Now</button>
+    </div>
+
+    <div class="product-card" data-name="shock front shock">
+        <img src="image/image/frontshock.png">
+        <h3>Front Shock</h3>
+        <p>Enhanced suspension for smoother and controlled riding</p>
+        <span class="price">₱6,500</span>
+        
+        <button class="add-cart">Add to Cart</button>
+        <button class="buy-now">Buy Now</button>
+    </div>
+
+    <div class="product-card" data-name="brake brake master">
+        <img src="image/image/rcbbrake.png">
+        <h3>Brake Master</h3>
+        <p>High-precision braking system for maximum safety control</p>
+        <span class="price">₱6,200</span>
+        
+        <button class="add-cart">Add to Cart</button>
+        <button class="buy-now">Buy Now</button>
+    </div>
+
+</div>
+
+</section>
+
+ </section>
+
+<section class="portfolio" id="portfolio">
+    <h2>OUR PORTFOLIO</h2>
+
+    <h1 id="devName"></h1>
+
+    <div class="portfolio-grid">
+
+        <!-- ===========================================PROJECT 1 ================= -->
+        <a href="rodel.html" class="portfolio-card">
+            <img src="image/image/photo.jpg" alt="Engine Upgrade">
+            <div class="portfolio-info">
+                <h3>Rodel Alfred</h3>
+                <p>(PROJECT MANAGER)</p>
+                <p>PROGRAMMER</p>
+            </div>
+        </a>
+
+        <!-- ============================================PROJECT 2 ================= -->
+        <a href="prince.html" class="portfolio-card">
+            <img src="image/image/prince.jpg" alt="Brake System">
+            <div class="portfolio-info">
+                <h3>PRINCE</h3>
+                <p>(MEMBERS)</p>
+                <p>STORY BOARD</p>
+            </div>
+        </a>
+
+        <!-- =============================================PROJECT 3 ================= -->
+        <a href="ronnie.html" class="portfolio-card">
+            <img src="image/image/ronnie.jpg" alt="Full Custom Bike">
+            <div class="portfolio-info">
+                <h3>RONNIE</h3>
+                <p>(MEMBERS)</p>
+                <p>DOCUMENTS</p>
+            </div>
+        </a>
+
+        <!-- ==========================================PROJECT 4 (NEW) ================= -->
+        <a href="mark.html" class="portfolio-card">
+            <img src="image/image/mark.jpg" alt="Suspension Upgrade">
+            <div class="portfolio-info">
+                <h3>MARK</h3>
+                <p>(MEMBERS)</p>
+                <p>DOCUMENTS</p>
+            </div>
+        </a>
+
+    </div>
+</section>
+
+<!-- =============================================CONTACT ================= -->
+<section class="contact" id="contact">
+    <div class="contact-container">
+        <h2>Contact Us</h2>
+
+        <div class="contact-wrapper">
+
+            <!-- ====================================CONTACT INFO ================= -->
+            <div class="contact-info">
+
+                <div class="info-item">
+                    <span class="info-icon">📍</span>
+                    <p>123 Moto Street, Quezon City, Philippines</p>
+                </div>
+
+                <div class="info-item">
+                    <span class="info-icon">📧</span>
+                    <p>motopartshub@gmail.com</p>
+                </div>
+
+                <div class="info-item">
+                    <span class="info-icon">📞</span>
+                    <p>0912-345-6789</p>
+                </div>
+
+                <div class="info-item">
+                    <span class="info-icon">🕒</span>
+                    <div>
+                        <p>Mon - Fri: 9:00 AM - 5:00 PM</p>
+                        <p>Sat: 10:00 AM - 3:00 PM</p>
+                        <p>Sun: Closed</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- ======================================CONTACT FORM ================= -->
+            <div class="contact-form">
+
+                <form action="#">
+                    <input type="text" placeholder="Your name" required>
+                    <input type="email" placeholder="Your email" required>
+                    <textarea placeholder="Your message" rows="5" required></textarea>
+
+                    <button type="submit" class="submit-btn">
+                        Submit
+                    </button>
+                </form>
+
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<script>
+//------------------------------------================= AUTH STATUS =================
+let isLoggedIn = false;
+let registeredUser = null;
+
+//-----------------------------------================= OPEN POPUPS =================
+function openLogin() {
+    document.getElementById("loginPopup").style.display = "flex";
+}
+
+function openRegister() {
+    document.getElementById("registerPopup").style.display = "flex";
+}
+
+// ================= CLOSE POPUPS =================
+function closePopup() {
+    document.getElementById("loginPopup").style.display = "none";
+    document.getElementById("registerPopup").style.display = "none";
+}
+
+//------------------------------------------================= REGISTER FUNCTION (SHOPEE STYLE) =================
+
+function registerUser() {
+
+    const username = document.getElementById("registerUsername").value.trim();
+    const email = document.getElementById("registerEmail").value.trim();
+    const password = document.getElementById("registerPassword").value.trim();
+
+    const phone = document.getElementById("registerPhone")?.value.trim();
+    const province = document.getElementById("registerProvince")?.value.trim();
+    const city = document.getElementById("registerCity")?.value.trim();
+    const barangay = document.getElementById("registerBarangay")?.value.trim();
+    const address = document.getElementById("registerAddress")?.value.trim();
+
+    //---------------------------------------------------------================= VALIDATION =================
+
+    if (!username || !email || !password || !phone || !province || !city || !barangay || !address) {
+        alert("⚠ Please complete all required fields!");
+        return;
+    }
+
+    // username rule
+    if (username.length < 3 || username.length > 20) {
+        alert("⚠ Username must be 3–20 characters!");
+        return;
+    }
+
+    // email rule
+    if (!email.includes("@") || !email.includes(".")) {
+        alert("⚠ Invalid email address!");
+        return;
+    }
+
+    // password rule
+    if (password.length < 6) {
+        alert("⚠ Password must be at least 6 characters!");
+        return;
+    }
+
+    // phone validation (PH format basic check)
+    if (phone.length < 10 || phone.length > 15) {
+        alert("⚠ Invalid phone number!");
+        return;
+    }
+
+    //-----------------------------------------================= SAVE USER =================
+    registeredUser = {
+        username,
+        email,
+        password,
+        phone,
+        province,
+        city,
+        barangay,
+        address
+    };
+
+    isLoggedIn = true;
+
+    closePopup();
+
+    alert("🎉 Registered successfully! You can now shop 🛒");
+}
+
+//------------------------------------------------ ================= LOGIN FUNCTION =================
+function loginUser() {
+
+    const email = document.getElementById("loginEmail").value.trim();
+    const password = document.getElementById("loginPassword").value.trim();
+
+    if (!email || !password) {
+        alert("⚠ Please enter email and password!");
+        return;
+    }
+
+    if (!registeredUser) {
+        alert("⚠ No account found. Please register first!");
+        openRegister();
+        return;
+    }
+
+    if (email !== registeredUser.email || password !== registeredUser.password) {
+        alert("⚠ Incorrect email or password!");
+        return;
+    }
+
+    isLoggedIn = true;
+
+    closePopup();
+
+    alert("Welcome back " + registeredUser.username + " 🏍️");
+}
+
+//--------------------------------------------------================= REQUIRE LOGIN BEFORE SHOP =================
+function requireLogin() {
+    if (!isLoggedIn) {
+        alert("🛒 Please register or login first before shopping!");
+        openRegister();
+        return false;
+    }
+    return true;
+}
+
+//-------------------------------------------------------================= PRODUCT BUTTON EVENTS =================
+document.querySelectorAll(".add-cart").forEach(btn => {
+    btn.addEventListener("click", () => {
+        if (!requireLogin()) return;
+        alert("Added to cart 🛒");
+    });
+});
+
+document.querySelectorAll(".buy-now").forEach(btn => {
+    btn.addEventListener("click", () => {
+        if (!requireLogin()) return;
+        alert("Proceeding to checkout 💳");
+    });
+});
+
+function searchProduct() {
+    const input = document.getElementById("searchInput").value.toLowerCase().trim();
+    const products = document.querySelectorAll(".product-card");
+
+    let found = false;
+
+    products.forEach(product => {
+        const name = (product.getAttribute("data-name") || "").toLowerCase();
+
+        if (name.includes(input) && input !== "") {
+            product.scrollIntoView({
+                behavior: "smooth",
+                block: "center"
+            });
+
+            product.style.border = "2px solid #ff0000";
+            product.style.boxShadow = "0 0 25px rgba(255, 0, 0, 0.6)";
+            product.style.transform = "scale(1.05)";
+            product.style.transition = "0.3s ease";
+
+            setTimeout(() => {
+                product.style.border = "";
+                product.style.boxShadow = "";
+                product.style.transform = "";
+            }, 2000);
+
+            found = true;
+        }
+    });
+
+    if (!found) {
+        alert("Product not found");
+    }
+}
+
+function filterProduct(keyword, event) {
+
+    event.preventDefault();
+
+    const products = document.querySelectorAll(".product-card");
+
+    document.getElementById("products").scrollIntoView({
+        behavior: "smooth"
+    });
+
+    setTimeout(() => {
+
+        products.forEach(product => {
+            const name = (product.getAttribute("data-name") || "").toLowerCase();
+
+            if (name.includes(keyword)) {
+
+               
+                product.style.border = "2px solid #ff0000";
+                product.style.boxShadow = "0 0 30px rgba(255, 0, 0, 0.7)";
+                product.style.transform = "scale(1.06)";
+                product.style.transition = "0.3s ease";
+                product.style.opacity = "1";
+
+            } else {
+             
+                product.style.opacity = "0.2";
+            }
+
+            setTimeout(() => {
+                product.style.border = "";
+                product.style.boxShadow = "";
+                product.style.transform = "";
+                product.style.opacity = "";
+            }, 3000);
+
+        });
+
+    }, 500);
+}
+
+const data = {
+    dev1: {
+        name: "Developer 1",
+        projects: [
+            { img: "image/project1.jpg", title: "Engine Upgrade", desc: "High performance engine build" },
+            { img: "image/project2.jpg", title: "Brake System", desc: "Advanced braking setup" }
+        ]
+    },
+
+    dev2: {
+        name: "Developer 2",
+        projects: [
+            { img: "image/project3.jpg", title: "Custom Bike", desc: "Full build project" }
+        ]
+    }
+};
+
+const urlParams = new URLSearchParams(window.location.search);
+const dev = urlParams.get("dev");
+
+const devData = data[dev];
+
+if (devData) {
+    document.getElementById("devName").textContent = devData.name;
+
+    const grid = document.getElementById("portfolioGrid");
+
+    devData.projects.forEach(p => {
+        grid.innerHTML += `
+            <div class="portfolio-card">
+                <img src="${p.img}">
+                <h3>${p.title}</h3>
+                <p>${p.desc}</p>
+            </div>
+        `;
+    });
+}
+
+</script>
+
+<!------------------------------------------------------------ FOOTER -->
+<footer class="footer">
+    <div class="footer-container">
+
+        <!---------------------------------------LEFT: BRAND -->
+        <div class="footer-brand">
+            <h2>🏍️ MotoParts Hub</h2>
+            <p>Premium motorcycle parts built for performance, durability, and style.</p>
+
+            <div class="footer-contact">
+                <p>📞 0912-345-6789</p>
+                <p>📧 motopartshub@gmail.com</p>
+                <p>📍 Quezon City, Philippines</p>
+            </div>
+        </div>
+
+        <!-----------------------------------QUICK LINKS -->
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#products">Products</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <!---------------------------------------PRODUCTS -->
+        <div class="footer-links">
+    <h3>Products</h3>
+    <a href="#products" onclick="filterProduct('engine', event)">Engine Parts</a>
+    <a href="#products" onclick="filterProduct('brake', event)">Brake System</a>
+    <a href="#products" onclick="filterProduct('shock', event)">Suspension</a>
+    <a href="#products" onclick="filterProduct('accessory', event)">Accessories</a>
+</div>
+        <!-------------------------------------SOCIAL -->
+       <div class="social-icons">
+    <a href="#"><i class="fab fa-facebook-f"></i></a>
+    <a href="#"><i class="fab fa-instagram"></i></a>
+    <a href="#"><i class="fas fa-envelope"></i></a>
+    <a href="#"><i class="fas fa-phone"></i></a>
+</div>
+
+    </div>
+
+    <!----------------------------------------------BOTTOM -->
+    <div class="footer-bottom">
+        <p>© 2026 MotoParts Hub | All Rights Reserved</p>
+    </div>
+</footer>
+
+</body>
+</html>
